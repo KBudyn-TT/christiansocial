@@ -102,8 +102,8 @@ Week 1 is klaar: 28 reels, 28 posts en 28 stories. Klik op een bestand voor de d
 | 15:00 | Story | [story-3_15u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/story-3_15u00.jpg) | Vragensticker |
 | 17:00 | Reel | [reel-3_17u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/reel-3_17u00.mp4) | Welke fout heeft jou het meest geleerd? |
 | 18:00 | Post | [post-3_18u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/post-3_18u00.jpg) | Probeer het. Dan is het al meer dan nul. |
-| 20:30 | Reel | [reel-4_20u30.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/reel-4_20u30.mp4) | Je hoeft niet alles te weten. Alleen de volgende stap. |
-| 21:30 | Post | [post-4_21u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/post-4_21u30.jpg) | Waar droom jij van? Klein of groot, alles mag. |
+| 20:30 | Reel | [reel-4_20u30.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/reel-4_20u30.mp4) | Wat is jouw droom? En welke datum zet je erbij? |
+| 21:30 | Post | [post-4_21u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/post-4_21u30.jpg) | Zet er een datum op. Dan wordt het een plan. Welke datum is het bij jou? |
 | 22:00 | Story | [story-4_22u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/story-4_22u00.jpg) | Poll: Ja / Nog niet |
 
 ## do 7 jan · Geduld
