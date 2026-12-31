@@ -1,422 +1,128 @@
-# Chri Stian · contentplan 31 december tot 27 januari
-
-8 reels, 12 posts (waarvan 2 carrousels) en 4 storyreeksen. Elke link hieronder is een directe link naar het bestand.
-
-## Eerst je profiel
-
-- **Bio:** Websites en AI-assistenten voor lokale ondernemers. Mis geen klant meer. Stuur mij START.
-- **Omslagfoto:** [omslagfoto.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/profiel/omslagfoto.png)
-
-## Kalender
-
-### do 31 dec · Reel
-
-[01-dit-laat-ik-achter.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/reels/01-dit-laat-ik-achter.mp4)
-
-```text
-Dit laat ik achter in 2026.
-
-Nummer 4 kost je het meest, want die klanten bellen niet terug. De koffie blijft, daar valt niet over te onderhandelen.
-
-Wat laat jij hier?
-
-#ondernemen #discipline #nieuwjaar
-```
-
-> Vandaag nog posten: dit past enkel rond oud en nieuw.
-
-### vr 1 jan · Carrousel
-
-[12-carrousel-afspraken-2027-1.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/12-carrousel-afspraken-2027-1.png) · [12-carrousel-afspraken-2027-2.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/12-carrousel-afspraken-2027-2.png) · [12-carrousel-afspraken-2027-3.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/12-carrousel-afspraken-2027-3.png) · [12-carrousel-afspraken-2027-4.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/12-carrousel-afspraken-2027-4.png) · [12-carrousel-afspraken-2027-5.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/12-carrousel-afspraken-2027-5.png) · [12-carrousel-afspraken-2027-6.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/12-carrousel-afspraken-2027-6.png) · [12-carrousel-afspraken-2027-7.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/12-carrousel-afspraken-2027-7.png)
-
-<img src="posts/12-carrousel-afspraken-2027-1.png" width="220">
-
-```text
-5 afspraken met mezelf voor 2027.
-
-Geen goede voornemens. Afspraken. Een voornemen kun je vergeten, een afspraak moet je afzeggen.
-
-Nummer 3 wordt voor mij de moeilijkste. Welke voor jou?
-
-#ondernemer #discipline #2027
-```
-
-> Lees de 5 afspraken na. Ze staan in jouw naam, dus schrap wat niet klopt.
-
-### vr 1 jan · Story
-
-[D1-nieuwjaar.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/stories/D1-nieuwjaar.png) · [D2-nieuwjaar.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/stories/D2-nieuwjaar.png)
-
-<img src="stories/D1-nieuwjaar.png" width="220">
-
-> Zet op D2 een vragensticker: “Mijn ene doel is…”. Deel de antwoorden de dag erna.
-
-### za 2 jan · Post
-
-[01-intro.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/01-intro.png)
-
-<img src="posts/01-intro.png" width="220">
-
-```text
-Even voorstellen.
-
-Ik ben Christian, uit Grobbendonk. Met VOCELIX bouw ik websites en AI-assistenten voor lokale ondernemers.
-
-Waarom? Omdat goede vakmensen klanten verliezen om een domme reden: ze zijn aan het werk en kunnen niet opnemen.
-
-Hier deel ik wat ik bouw, wat werkt, wat mislukt, en af en toe een schop onder de kont. Ook de mijne.
-
-Wat doe jij? Vertel het hieronder, dan kom ik kijken.
-```
-
-> Zet deze vast bovenaan je profiel. Heb je een gewone foto van jezelf aan het werk? Gebruik die, die wekt meer vertrouwen.
-
-### zo 3 jan · Reel
-
-[07-vandaag-is-ook-een-dag.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/reels/07-vandaag-is-ook-een-dag.mp4)
-
-```text
-Maandag is de drukste dag van het jaar. Iedereen begint dan.
-
-Begin vandaag, dan ben je maandag al een dag voor.
-
-#motivatie #discipline #ondernemen
-```
-
-### ma 4 jan · Reel
-
-[02-gemiste-oproep-discipline.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/reels/02-gemiste-oproep-discipline.mp4)
-
-```text
-3 gemiste oproepen van Discipline.
-
-Eerlijk: wie van de vier heb jij vanochtend opgenomen? Bed, Motivatie, Excuses of Discipline?
-
-#discipline #motivatie #mindset
-```
-
-> Op het scherm staat maandag 4 januari. Post hem dus echt die ochtend, rond 06:00.
-
-### di 5 jan · Post
-
-[05-kies-er-een.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/05-kies-er-een.png)
-
-<img src="posts/05-kies-er-een.png" width="220">
-
-```text
-A of B? En vooral: waarom?
-
-Ik zeg B. Eén grote klant die vertrekt, en een derde van je omzet is weg.
-
-Overtuig me van A.
-```
-
-> Zeg je eigen mening en reageer op elk antwoord. Kies zelf A als je dat eerlijker vindt.
-
-### wo 6 jan · Reel
-
-[03-pov-op-de-ladder.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/reels/03-pov-op-de-ladder.mp4)
-
-```text
-Dit gebeurt elke dag bij dakwerkers, schilders en loodgieters. Je doet je werk goed, en precies daardoor mis je de volgende klant.
-
-Hoe los jij dat op als je niet kunt opnemen?
-
-#dakwerker #schilder #loodgieter #zelfstandige
-```
-
-> Hier zitten je klanten. Deel hem ook zelf in 1 of 2 groepen waar je al meepraat.
-
-### wo 6 jan · Story
-
-[A1-gemiste-oproepen.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/stories/A1-gemiste-oproepen.png) · [A2-gemiste-oproepen.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/stories/A2-gemiste-oproepen.png) · [A3-gemiste-oproepen.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/stories/A3-gemiste-oproepen.png)
-
-<img src="stories/A1-gemiste-oproepen.png" width="220">
-
-> A1: poll “0 / 1-3 / 4-10 / geen idee”. A3: linksticker naar vocelix.com. Bewaar als hoogtepunt “VOCELIX”.
-
-### do 7 jan · Post
-
-[02-discipline-is-er-al.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/02-discipline-is-er-al.png)
-
-<img src="posts/02-discipline-is-er-al.png" width="220">
-
-```text
-Motivatie is een gast. Leuk als ze komt, maar je kunt er niet op bouwen.
-
-Discipline woont bij je in.
-
-#discipline #hardwerken
-```
-
-### vr 8 jan · Zelf filmen
-
-```text
-Waarom ik met VOCELIX begonnen ben. Het korte antwoord.
-```
-
-> Script 1 hieronder.
-
-### za 9 jan · Post
-
-[08-rust.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/08-rust.png)
-
-<img src="posts/08-rust.png" width="220">
-
-```text
-Niemand post dit, dus doe ik het.
-
-Je hoeft vandaag niks te bewijzen. Een machine die nooit stilstaat, gaat kapot. Jij ook.
-
-Wat doe jij om je hoofd leeg te maken?
-```
-
-### zo 10 jan · Reel
-
-[08-motivatie-vs-discipline.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/reels/08-motivatie-vs-discipline.mp4)
-
-```text
-“Ik voel het precies toch niet zo.”
-
-We kennen allemaal een Motivatie. Wie is de Discipline in jouw leven?
-
-#motivatie #discipline #hardwerken
-```
-
-### ma 11 jan · Carrousel
-
-[11-carrousel-klanten-verliezen-1.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/11-carrousel-klanten-verliezen-1.png) · [11-carrousel-klanten-verliezen-2.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/11-carrousel-klanten-verliezen-2.png) · [11-carrousel-klanten-verliezen-3.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/11-carrousel-klanten-verliezen-3.png) · [11-carrousel-klanten-verliezen-4.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/11-carrousel-klanten-verliezen-4.png) · [11-carrousel-klanten-verliezen-5.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/11-carrousel-klanten-verliezen-5.png) · [11-carrousel-klanten-verliezen-6.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/11-carrousel-klanten-verliezen-6.png) · [11-carrousel-klanten-verliezen-7.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/11-carrousel-klanten-verliezen-7.png)
-
-<img src="posts/11-carrousel-klanten-verliezen-1.png" width="220">
-
-```text
-5 plekken waar je klanten verliest zonder het te merken.
-
-Je hoeft hiervoor niks te kopen. Neem 10 minuten, je eigen gsm, en loop ze af alsof je je eigen klant bent.
-
-Bij welk nummer schrok je?
-
-#ondernemer #lokaleondernemer #klanten
-```
-
-> Wie een nummer reageert: geef één gratis tip terug. Zo beginnen gesprekken.
-
-### di 12 jan · Post
-
-[04-eerst-lachen-ze.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/04-eerst-lachen-ze.png)
-
-<img src="posts/04-eerst-lachen-ze.png" width="220">
-
-```text
-En daarna willen ze korting, omdat ze je “al van in het begin kennen”.
-
-Wat was de eerste reactie toen jij begon?
-
-#ondernemen #doorzetten
-```
-
-### wo 13 jan · Reel
-
-[06-22u14-in-de-zetel.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/reels/06-22u14-in-de-zetel.mp4)
-
-```text
-Dit is een voorbeeldgesprek, zo werkt een AI-assistent van VOCELIX.
-
-De klant krijgt meteen antwoord. Jij krijgt een afspraak in je agenda. En je serie loopt gewoon door.
-
-Wil je horen hoe dit voor jouw zaak klinkt? Stuur mij START.
-
-#AI #zelfstandige #loodgieter
-```
-
-> Dit is de enige echte verkoopreel. Laat “voorbeeldgesprek” in de tekst staan.
-
-### wo 13 jan · Story
-
-[C1-stel-je-vraag.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/stories/C1-stel-je-vraag.png) · [C2-stel-je-vraag.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/stories/C2-stel-je-vraag.png)
-
-<img src="stories/C1-stel-je-vraag.png" width="220">
-
-> C2: vragensticker. Film je antwoorden met je gezicht in beeld, 15 seconden per vraag.
-
-### do 14 jan · Post
-
-[07-vul-aan.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/07-vul-aan.png)
-
-<img src="posts/07-vul-aan.png" width="220">
-
-```text
-Ondernemen is 10% talent en 90% ______.
-
-Ik begin: 90% wachten op betaling.
-
-Jouw beurt.
-```
-
-### vr 15 jan · Zelf filmen
-
-```text
-Kijk mee op mijn scherm: zo bouw ik een website voor een lokale zaak.
-```
-
-> Script 2 hieronder.
-
-### zo 17 jan · Reel
-
-[04-dag-1-tot-365.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/reels/04-dag-1-tot-365.mp4)
-
-```text
-Dag 1 kijkt niemand. Dag 365 noemen ze het geluk.
-
-Op welke dag zit jij?
-
-#doorzetten #discipline #ondernemen
-```
-
-### ma 18 jan · Post
-
-[10-gemiste-oproep.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/10-gemiste-oproep.png)
-
-<img src="posts/10-gemiste-oproep.png" width="220">
-
-```text
-06:00. Ze liet het lang overgaan.
-
-Waarvoor zou jij morgen wél opnemen?
-
-#motivatie #doelen
-```
-
-### di 19 jan · Zelf filmen
-
-```text
-Ik bel mijn eigen AI-assistent en probeer haar in de war te brengen.
-```
-
-> Script 3 hieronder.
-
-### wo 20 jan · Post
-
-[03-je-concurrent.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/03-je-concurrent.png)
-
-<img src="posts/03-je-concurrent.png" width="220">
-
-```text
-Hard, maar vaak waar.
-
-Test het: bel vandaag eens naar je eigen zaak terwijl je aan het werk bent. Wat hoort je klant?
-
-#zelfstandige #klanten
-```
-
-### do 21 jan · Reel
-
-[05-ondernemen-ja-maar.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/reels/05-ondernemen-ja-maar.mp4)
-
-```text
-Vrienden: “Zalig, eigen baas zijn.”
-
-Ik, zondag om 22:00:
-
-Welke “maar” ontbreekt hier?
-
-#zelfstandige #ondernemen
-```
-
-### vr 22 jan · Post
-
-[09-niet-vroeg.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/09-niet-vroeg.png)
-
-<img src="posts/09-niet-vroeg.png" width="220">
-
-```text
-Om 5 uur opstaan maakt je geen betere ondernemer. Doen wat je beloofd hebt wel. Hoe laat dat ook is.
-
-Ochtendmens of avondmens?
-```
-
-### vr 22 jan · Story
-
-[B1-eerlijk-antwoord.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/stories/B1-eerlijk-antwoord.png) · [B2-eerlijk-antwoord.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/stories/B2-eerlijk-antwoord.png) · [B3-eerlijk-antwoord.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/stories/B3-eerlijk-antwoord.png)
-
-<img src="stories/B1-eerlijk-antwoord.png" width="220">
-
-> B1: poll “voor 6 / 6-7 / 7-8 / zwijg”. B2: schuifsticker.
-
-### zo 24 jan · Zelf filmen
-
-```text
-Een fout die me een klant kostte.
-```
-
-> Script 4 hieronder.
-
-### ma 25 jan · Post
-
-[06-druk-is-geen-omzet.png](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/posts/06-druk-is-geen-omzet.png)
-
-<img src="posts/06-druk-is-geen-omzet.png" width="220">
-
-```text
-Ik ben dagen druk geweest zonder één euro te verdienen. Mooi logo gemaakt, mapjes gesorteerd, “research” gedaan.
-
-Nu vraag ik elke ochtend: welke ene taak brengt vandaag een klant dichterbij?
-
-Wat is die van jou?
-```
-
-> Klopt dit voorbeeld niet voor jou? Zet er je eigen voorbeeld in.
-
-### wo 27 jan · Zelf filmen
-
-```text
-Wat ik deze maand bouwde, en wat het opleverde.
-```
-
-> Script 5 hieronder. Kijk daarna welke 3 berichten het meest gedeeld zijn en maak daar in februari meer van.
-
-## Scripts om zelf te filmen
-
-Gsm rechtop, licht op je gezicht, 20 tot 40 seconden. Eén keer opnemen is genoeg.
-
-**1. Waarom ik begon**
-
-- “Goede vakmensen verliezen klanten omdat ze… werken.”
-- Vertel één echt moment waarop je dat zag gebeuren.
-- “Daarom bouw ik systemen die opnemen als jij dat niet kunt.”
-- “Herken je dit? Vertel.”
-
-**2. Bouw mee**
-
-- Begin met het eindresultaat, 2 seconden.
-- Dan versneld je scherm, van leeg naar klaar.
-- Zeg 3 keuzes hardop: waarom die foto, die knop, die tekst.
-- Vraag de klant eerst of je zijn zaak mag tonen.
-
-**3. Ik test mijn eigen AI**
-
-- “Ik ga proberen mijn eigen assistent gek te maken.”
-- Bel op luidspreker, stel 3 lastige vragen.
-- Laat ook zien waar het misgaat.
-- “Wat moet ik de volgende keer vragen?”
-
-**4. Een echte fout**
-
-- “Deze fout kostte me een klant.”
-- Wat gebeurde er, wat deed jij verkeerd?
-- Wat doe je nu anders?
-- Noem de klant niet bij naam.
-
-**5. Maandoverzicht**
-
-- “27 dagen. Dit heb ik gebouwd.”
-- 5 snelle beelden van echt werk.
-- Eén echt cijfer, ook als het klein is.
-- “Volgende maand wil ik…”
-
-## Elke dag 15 minuten
-
-1. Antwoord op elke reactie, liefst binnen het uur na je post.
-2. Laat 5 echte reacties achter bij lokale ondernemers. Geen "mooi!", wel een vraag of een tip.
-3. Zet één story van je eigen dag online.
-4. Stuurt iemand START? Vraag eerst: "Welke zaak heb je, en waar loop je klanten mis?" Verkoop pas daarna.
+# Chri Stian · content 2027
+
+Week 1 is klaar: 28 reels, 28 posts en 28 stories. Klik op een bestand voor de directe link.
+
+> De reels hier zijn een lichtere versie. De beste kwaliteit staat in de map `Christian/week-01` op je computer.
+
+## vr 1 jan · Nieuw begin
+
+| Tijd | Soort | Link | Tekst of sticker |
+|---|---|---|---|
+| 07:00 | Reel | [reel-1_07u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-1_vr-1-jan/reel-1_07u00.mp4) | Nieuw jaar. Wat is het ENE ding dat jij elke dag gaat doen? |
+| 07:30 | Story | [story-1_07u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-1_vr-1-jan/story-1_07u30.jpg) | Vragensticker: “Mijn doel is…” |
+| 08:30 | Post | [post-1_08u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-1_vr-1-jan/post-1_08u30.jpg) | Een leeuw vraagt niet of hij mag beginnen. Jij ook niet. |
+| 11:00 | Story | [story-2_11u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-1_vr-1-jan/story-2_11u00.jpg) | Vragensticker |
+| 12:00 | Reel | [reel-2_12u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-1_vr-1-jan/reel-2_12u00.mp4) | Doe jij mee? Zeg welke je vandaag doet: 1, 2 of 3. |
+| 13:00 | Post | [post-2_13u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-1_vr-1-jan/post-2_13u00.jpg) | Waar wil jij in december staan? |
+| 15:00 | Story | [story-3_15u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-1_vr-1-jan/story-3_15u00.jpg) | Poll: Thuis / Uit |
+| 17:00 | Reel | [reel-3_17u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-1_vr-1-jan/reel-3_17u00.mp4) | Je hebt niet alles nodig om te beginnen. Wat heb jij al wel? |
+| 18:00 | Post | [post-3_18u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-1_vr-1-jan/post-3_18u00.jpg) | Wat is jouw vlam? |
+| 20:30 | Reel | [reel-4_20u30.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-1_vr-1-jan/reel-4_20u30.mp4) | Wie zou jij als eerste trakteren? |
+| 21:30 | Post | [post-4_21u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-1_vr-1-jan/post-4_21u30.jpg) | A of B? En waarom? |
+| 22:00 | Story | [story-4_22u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-1_vr-1-jan/story-4_22u00.jpg) | Geen sticker |
+
+## za 2 jan · Kleine stappen
+
+| Tijd | Soort | Link | Tekst of sticker |
+|---|---|---|---|
+| 07:00 | Reel | [reel-1_07u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-2_za-2-jan/reel-1_07u00.mp4) | Welke trede neem jij vandaag? |
+| 07:30 | Story | [story-1_07u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-2_za-2-jan/story-1_07u30.jpg) | Vragensticker |
+| 08:30 | Post | [post-1_08u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-2_za-2-jan/post-1_08u30.jpg) | Meer is het niet. Begin met trede 1. |
+| 11:00 | Story | [story-2_11u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-2_za-2-jan/story-2_11u00.jpg) | Poll: Ja / Straks |
+| 12:00 | Reel | [reel-2_12u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-2_za-2-jan/reel-2_12u00.mp4) | Stuur dit naar iemand die al lang wil beginnen. |
+| 13:00 | Post | [post-2_13u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-2_za-2-jan/post-2_13u00.jpg) | Kies er vandaag één. Alleen die ene. Welke? |
+| 15:00 | Story | [story-3_15u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-2_za-2-jan/story-3_15u00.jpg) | Poll: Sushi / Frietjes |
+| 17:00 | Reel | [reel-3_17u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-2_za-2-jan/reel-3_17u00.mp4) | 60 uur per jaar. Wat zou jij willen leren? |
+| 18:00 | Post | [post-3_18u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-2_za-2-jan/post-3_18u00.jpg) | Waarin word jij vandaag een klein beetje beter? |
+| 20:30 | Reel | [reel-4_20u30.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-2_za-2-jan/reel-4_20u30.mp4) | Groei zie je vaak pas later. Hou vol. |
+| 21:30 | Post | [post-4_21u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-2_za-2-jan/post-4_21u30.jpg) | Iets ziet er simpel uit als iemand er heel lang op geoefend heeft. |
+| 22:00 | Story | [story-4_22u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-2_za-2-jan/story-4_22u00.jpg) | Vragensticker |
+
+## zo 3 jan · Discipline
+
+| Tijd | Soort | Link | Tekst of sticker |
+|---|---|---|---|
+| 07:00 | Reel | [reel-1_07u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-3_zo-3-jan/reel-1_07u00.mp4) | Luister jij vandaag naar motivatie of naar discipline? |
+| 07:30 | Story | [story-1_07u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-3_zo-3-jan/story-1_07u30.jpg) | Poll: Voor 7 / Na 7 |
+| 08:30 | Post | [post-1_08u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-3_zo-3-jan/post-1_08u30.jpg) | Zin komt vaak pas als je al bezig bent. |
+| 11:00 | Story | [story-2_11u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-3_zo-3-jan/story-2_11u00.jpg) | Schuifsticker: vlam |
+| 12:00 | Reel | [reel-2_12u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-3_zo-3-jan/reel-2_12u00.mp4) | Wat zien mensen niet van jouw werk? |
+| 13:00 | Post | [post-2_13u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-3_zo-3-jan/post-2_13u00.jpg) | Praat minder. Doe meer. |
+| 15:00 | Story | [story-3_15u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-3_zo-3-jan/story-3_15u00.jpg) | Poll: Ja / Euh… |
+| 17:00 | Reel | [reel-3_17u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-3_zo-3-jan/reel-3_17u00.mp4) | Welke regel is voor jou het moeilijkst? |
+| 18:00 | Post | [post-3_18u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-3_zo-3-jan/post-3_18u00.jpg) | Ochtend of avond? A of B? |
+| 20:30 | Reel | [reel-4_20u30.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-3_zo-3-jan/reel-4_20u30.mp4) | Zit jij nu in een storm? Hou vol. |
+| 21:30 | Post | [post-4_21u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-3_zo-3-jan/post-4_21u30.jpg) | Wie boos wordt, denkt slecht. Adem in. Denk na. Doe dan pas iets. |
+| 22:00 | Story | [story-4_22u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-3_zo-3-jan/story-4_22u00.jpg) | Poll: Klaar / Help |
+
+## ma 4 jan · Maandag
+
+| Tijd | Soort | Link | Tekst of sticker |
+|---|---|---|---|
+| 07:00 | Reel | [reel-1_07u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-4_ma-4-jan/reel-1_07u00.mp4) | Naar wie luisterde jij vanmorgen? |
+| 07:30 | Story | [story-1_07u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-4_ma-4-jan/story-1_07u30.jpg) | Vragensticker |
+| 08:30 | Post | [post-1_08u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-4_ma-4-jan/post-1_08u30.jpg) | Hoe drink jij hem? |
+| 11:00 | Story | [story-2_11u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-4_ma-4-jan/story-2_11u00.jpg) | Poll: 1 / 2 / 3 / Te veel |
+| 12:00 | Reel | [reel-2_12u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-4_ma-4-jan/reel-2_12u00.mp4) | Probeer dit 7 dagen. Vertel me hoe het ging. |
+| 13:00 | Post | [post-2_13u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-4_ma-4-jan/post-2_13u00.jpg) | Bewaar dit voor elke maandag. |
+| 15:00 | Story | [story-3_15u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-4_ma-4-jan/story-3_15u00.jpg) | Vragensticker |
+| 17:00 | Reel | [reel-3_17u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-4_ma-4-jan/reel-3_17u00.mp4) | Voor iedereen die vandaag weer aan het werk is. Wat is jouw werk? |
+| 18:00 | Post | [post-3_18u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-4_ma-4-jan/post-3_18u00.jpg) | Regen, wind of kou. Zij staan er. Ken jij zo iemand? Zeg eens dankjewel. |
+| 20:30 | Reel | [reel-4_20u30.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-4_ma-4-jan/reel-4_20u30.mp4) | In welk ding wil jij heel goed worden? |
+| 21:30 | Post | [post-4_21u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-4_ma-4-jan/post-4_21u30.jpg) | Wie bouwt hier ook iets in de buurt van Antwerpen? Laat van je horen. |
+| 22:00 | Story | [story-4_22u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-4_ma-4-jan/story-4_22u00.jpg) | Poll: Ja / Dubbel |
+
+## di 5 jan · Klanten
+
+| Tijd | Soort | Link | Tekst of sticker |
+|---|---|---|---|
+| 07:00 | Reel | [reel-1_07u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-5_di-5-jan/reel-1_07u00.mp4) | Hoeveel oproepen mis jij op een drukke dag? |
+| 07:30 | Story | [story-1_07u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-5_di-5-jan/story-1_07u30.jpg) | Poll: Ja / Ooit |
+| 08:30 | Post | [post-1_08u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-5_di-5-jan/post-1_08u30.jpg) | Een klant wacht niet lang. Hoe zorg jij dat er altijd iemand antwoordt? |
+| 11:00 | Story | [story-2_11u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-5_di-5-jan/story-2_11u00.jpg) | Vragensticker |
+| 12:00 | Reel | [reel-2_12u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-5_di-5-jan/reel-2_12u00.mp4) | Naar welke zaak ga jij altijd terug? En waarom? |
+| 13:00 | Post | [post-2_13u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-5_di-5-jan/post-2_13u00.jpg) | Vier dingen die niets kosten. Welke doe jij al? |
+| 15:00 | Story | [story-3_15u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-5_di-5-jan/story-3_15u00.jpg) | Vragensticker. Antwoord met een filmpje van jezelf. |
+| 17:00 | Reel | [reel-3_17u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-5_di-5-jan/reel-3_17u00.mp4) | Snap je het? Stel gerust je vraag, ook een simpele. |
+| 18:00 | Post | [post-3_18u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-5_di-5-jan/post-3_18u00.jpg) | Maak vandaag 1 foto van je werk en zet hem online. Meer moet dat niet zijn. |
+| 20:30 | Reel | [reel-4_20u30.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-5_di-5-jan/reel-4_20u30.mp4) | Wat maakt dat jij iemand vertrouwt? |
+| 21:30 | Post | [post-4_21u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-5_di-5-jan/post-4_21u30.jpg) | Wat doen jouw klanten het meest? |
+| 22:00 | Story | [story-4_22u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-5_di-5-jan/story-4_22u00.jpg) | Vragensticker: “Zet hier je website” |
+
+## wo 6 jan · Durven
+
+| Tijd | Soort | Link | Tekst of sticker |
+|---|---|---|---|
+| 07:00 | Reel | [reel-1_07u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/reel-1_07u00.mp4) | Wat durf jij nog niet? |
+| 07:30 | Story | [story-1_07u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/story-1_07u30.jpg) | Vragensticker |
+| 08:30 | Post | [post-1_08u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/post-1_08u30.jpg) | Niet iedereen gaat mee. Ga toch. |
+| 11:00 | Story | [story-2_11u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/story-2_11u00.jpg) | Schuifsticker: spierbal |
+| 12:00 | Reel | [reel-2_12u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/reel-2_12u00.mp4) | Wie lachte er toen jij begon? |
+| 13:00 | Post | [post-2_13u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/post-2_13u00.jpg) | Welke stap vond jij eng, en ben je nu blij mee? |
+| 15:00 | Story | [story-3_15u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/story-3_15u00.jpg) | Vragensticker |
+| 17:00 | Reel | [reel-3_17u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/reel-3_17u00.mp4) | Welke fout heeft jou het meest geleerd? |
+| 18:00 | Post | [post-3_18u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/post-3_18u00.jpg) | Probeer het. Dan is het al meer dan nul. |
+| 20:30 | Reel | [reel-4_20u30.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/reel-4_20u30.mp4) | Je hoeft niet alles te weten. Alleen de volgende stap. |
+| 21:30 | Post | [post-4_21u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/post-4_21u30.jpg) | Waar droom jij van? Klein of groot, alles mag. |
+| 22:00 | Story | [story-4_22u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-6_wo-6-jan/story-4_22u00.jpg) | Poll: Ja / Nog niet |
+
+## do 7 jan · Geduld
+
+| Tijd | Soort | Link | Tekst of sticker |
+|---|---|---|---|
+| 07:00 | Reel | [reel-1_07u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-7_do-7-jan/reel-1_07u00.mp4) | Waar ben jij nu geduld voor aan het leren? |
+| 07:30 | Story | [story-1_07u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-7_do-7-jan/story-1_07u30.jpg) | Poll: Luxe / Gezellig |
+| 08:30 | Post | [post-1_08u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-7_do-7-jan/post-1_08u30.jpg) | Je trekt ook niet aan een plant om hem sneller te laten groeien. |
+| 11:00 | Story | [story-2_11u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-7_do-7-jan/story-2_11u00.jpg) | Vragensticker |
+| 12:00 | Reel | [reel-2_12u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-7_do-7-jan/reel-2_12u00.mp4) | Voor wie doe jij het? |
+| 13:00 | Post | [post-2_13u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-7_do-7-jan/post-2_13u00.jpg) | Voor wie wil jij een voorbeeld zijn? |
+| 15:00 | Story | [story-3_15u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-7_do-7-jan/story-3_15u00.jpg) | Poll: Tijd / Geld |
+| 17:00 | Reel | [reel-3_17u00.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-7_do-7-jan/reel-3_17u00.mp4) | Welke zin heb jij vandaag nodig: 1, 2 of 3? |
+| 18:00 | Post | [post-3_18u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-7_do-7-jan/post-3_18u00.jpg) | Wat heb jij vandaag geleerd? |
+| 20:30 | Reel | [reel-4_20u30.mp4](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-7_do-7-jan/reel-4_20u30.mp4) | Week 1 zit erop. Geef jezelf een cijfer van 1 tot 10. |
+| 21:30 | Post | [post-4_21u30.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-7_do-7-jan/post-4_21u30.jpg) | Wat ging goed deze week? Eén ding is genoeg. |
+| 22:00 | Story | [story-4_22u00.jpg](https://raw.githubusercontent.com/KBudyn-TT/christiansocial/main/week-01/dag-7_do-7-jan/story-4_22u00.jpg) | Poll: Ja / Tuurlijk |
+
+## Beeld en muziek
+
+Beelden: Pexels. Muziek: Mixkit (Stock Music Free License).
